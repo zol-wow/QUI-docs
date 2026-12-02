@@ -23,6 +23,9 @@ One archive supports interfaces **120100**, **120105**, and **16001**.
 See the [release notes](changelog) for cumulative changes and client-specific
 limits.
 
+**Unreleased** brings Forever action-bar rank upgrades, more accurate castbar timing,
+and Retail 12.1.7 support. See the [unreleased changes](changelog#unreleased).
+
 [Get Started](getting-started/){: .btn .btn-primary .fs-5 .mb-4 .mb-md-0 .mr-2 }
 [Explore Features](features/){: .btn .fs-5 .mb-4 .mb-md-0 .mr-2 }
 [View on GitHub](https://github.com/zol-wow/QUI){: .btn .fs-5 .mb-4 .mb-md-0 }
