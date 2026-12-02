@@ -6,7 +6,51 @@ nav_order: 5
 
 # Changelog
 
-This page summarizes the user-facing changes in each stable release. For every release entry and technical fix, see the full [CHANGELOG.md](https://github.com/zol-wow/QUI/blob/main/CHANGELOG.md).
+This page summarizes unreleased changes and published stable releases. For every release entry and technical fix, see the full [CHANGELOG.md](https://github.com/zol-wow/QUI/blob/main/CHANGELOG.md).
+
+## Unreleased
+
+The current source supports Retail 12.1.7 and Forever 1.60.1 (interfaces 120107 and 16001). The published 5.5.6-beta4 archive supports interfaces 120100, 120105, and 16001.
+
+### Added
+
+- Forever action bars automatically replace the previous highest spell rank
+  when a higher rank is learned. **Auto-upgrade Spell Ranks** is enabled by
+  default; deliberately lower ranks, macros, and items are preserved. Changes
+  wait until you leave combat and your cursor is empty.
+
+### Improved
+
+- The Cooldown Manager spell picker hides lower spell ranks. Existing saved
+  selections keep their assigned IDs.
+- Filled bars use rounded borders on Retail and Forever, including swing
+  timers and thicker border settings.
+
+### Fixed
+
+- TradeSkillMaster's settings window opens while QUI Chat is enabled instead
+  of failing with an assertion error and an empty page.
+- A module's **Enable** switch on its settings page, in search results, and in
+  the setup wizard matches its sidebar switch when the module's addon is
+  disabled for the current character.
+- Turning a module on or off from search results or the setup wizard also
+  enables or disables its addon for the current character, as the sidebar
+  switch does.
+- Unit-frame castbars on Retail and Forever update their progress, countdown,
+  and finish time when damage delays a cast or changes channel timing.
+- Refreshing boss casts longer than five seconds preserves their elapsed time
+  instead of restarting the displayed duration.
+- Empty bag and bank slots retain QUI styling instead of native background art.
+- The spellbook filter dropdown uses QUI styling, and the expand/collapse
+  control fits within its header.
+- The Forever character panel includes the player's surname.
+- Opening the Reminders Journal no longer attempts to restore invalid tier zero.
+- Quest-interaction cast and channel bars show localized **Opening** instead of
+  the internal **Opening - No Text** label, while preserving descriptive text.
+- Prevent protected cooldown values from causing Lua errors in action bars,
+  the cursor reticle, and action-button glows.
+- Keep QUI's AceDB and LibRangeCheck fixes active when another addon loads
+  an older copy first. Update LibSharedMedia to report rejected media assets.
 
 ## Current Release: 5.5.5
 
