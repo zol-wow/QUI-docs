@@ -6,11 +6,12 @@ nav_order: 5
 
 # Changelog
 
-This page summarizes unreleased changes and published stable releases. For every release entry and technical fix, see the full [CHANGELOG.md](https://github.com/zol-wow/QUI/blob/main/CHANGELOG.md).
+This page summarizes published stable releases. For every release entry and technical fix, see the full [CHANGELOG.md](https://github.com/zol-wow/QUI/blob/main/CHANGELOG.md).
 
-## Unreleased
+## Current Release: 5.5.6
 
-The current source supports Retail 12.1.7 and Forever 1.60.1 (interfaces 120107 and 16001). The published 5.5.6-beta4 archive supports interfaces 120100, 120105, and 16001.
+> **Stable release.** One download supports Retail 12.1.7 and experimental WoW
+> Forever 1.60.1 (interfaces 120107 and 16001).
 
 ### Added
 
@@ -52,7 +53,11 @@ The current source supports Retail 12.1.7 and Forever 1.60.1 (interfaces 120107 
 - Keep QUI's AceDB and LibRangeCheck fixes active when another addon loads
   an older copy first. Update LibSharedMedia to report rejected media assets.
 
-## Current Release: 5.5.5
+## v5.5.6-beta4
+
+The published 5.5.6-beta4 archive supports interfaces 120100, 120105, and 16001.
+
+## v5.5.5
 
 > **Stable release.** One download supports Midnight 12.1 live, Midnight
 > 12.1.5 PTR, and experimental WoW Forever 1.60.1 (interfaces 120100,
