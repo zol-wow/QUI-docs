@@ -9,6 +9,29 @@ QUI source inspected: Alpha `ee58125e01f7b1da4d6e967a4d375ee914691c1d`.
 
 **Stable QUI 5.5.5 uses one codebase, two isolated client corpora, and one archive for Midnight 12.1 live, Midnight 12.1.5 PTR, and experimental Forever 1.60.1 (interfaces 120100, 120105, and 16001). Client-specific changes remain limited to documented API, bank, library, resource, and profile differences.**
 
+## December 1 corpus refresh receipt
+
+Retail follows **12.1.7.71238** on `live`, pinned to
+[`978ef21c`](https://github.com/Gethe/wow-ui-source/tree/978ef21c3a9f4427064bea2bc5175aba034518b6).
+Forever follows **1.60.1.71139** on `forever`, pinned to
+[`d9c22e32`](https://github.com/Gethe/wow-ui-source/tree/d9c22e32cb240afb82bb2ecefbb78ef935333f59).
+The mirrors match the pinned file sets and bytes. Retail has 4,607 Interface
+files and 649 generated API documents. Forever has 4,500 Interface files and
+642 generated API documents. Each client's taint API index, LuaLS definitions,
+and isolated FrameXML graph were rebuilt from its own snapshot.
+
+Retail now documents character bank bag IDs 6–14 and account bank bag IDs 15–23,
+matching Forever. Both clients expose inbox pagination through child buttons and
+Mail refresh through mixin methods. Retail exposes the trainer's money frame
+through `ClassTrainerFrame.money`. The headless fixtures use the new native
+surfaces. The legacy mirror timer fixture retains its Classic FrameXML from
+the November 5 Retail pin. Native client testing remains pending.
+
+Replaying a previous Retail bank cache confirmed that the offline window can
+display old tabs 4 and 5 as tabs 1 and 2 after the ID shift. The Mail skinner
+still targets the previous globals for pagination and refresh. The Retail
+trainer skinner still targets the previous money-frame global.
+
 ## Stable 5.5.4 — November 5 corpus snapshots and compatibility fixes
 
 Retail follows **12.1.5.70783** on `live`, pinned to
