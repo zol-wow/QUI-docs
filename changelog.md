@@ -6,9 +6,17 @@ nav_order: 5
 
 # Changelog
 
-This page summarizes published stable releases. For every release entry and technical fix, see the full [CHANGELOG.md](https://github.com/zol-wow/QUI/blob/main/CHANGELOG.md).
+This page summarizes the current beta and previous stable releases. For every release entry and technical fix, see the full [CHANGELOG.md](https://github.com/zol-wow/QUI/blob/beta/CHANGELOG.md).
 
-## Current Release: 5.5.6
+## Current Release: 5.5.7-beta1
+
+> **Beta release.** One download supports Retail 12.1.7 and experimental WoW
+> Forever 1.60.1 (interfaces 120107 and 16001).
+
+QUI 5.5.7-beta1 starts the next beta cycle with the same addon behavior as
+stable 5.5.6. It retains all the features and fixes listed below.
+
+## v5.5.6
 
 > **Stable release.** One download supports Retail 12.1.7 and experimental WoW
 > Forever 1.60.1 (interfaces 120107 and 16001).
