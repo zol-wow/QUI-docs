@@ -63,7 +63,7 @@ _Use the Per-Bar page when one bar needs its own size, spacing, or layout withou
 | Lock buttons | Prevent dragging spells off bars | Enabled |
 | Range indicator | Tint out-of-range red | Enabled |
 | Fast usability | 50ms usability checks | Disabled |
-| Auto-upgrade Spell Ranks | Forever: replace the previous highest rank when a higher rank is learned | Enabled |
+| Auto-upgrade Spell Ranks | Replaces the previous highest rank when you learn a higher rank on Forever | Enabled |
 
 ## Good To Know
 

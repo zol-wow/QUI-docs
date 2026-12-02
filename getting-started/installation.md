@@ -7,14 +7,12 @@ nav_order: 1
 
 # Installation
 
-QUI 5.5.6-beta4 supports **Midnight 12.1 live**, **Midnight 12.1.5 PTR**, and
-experimental **WoW Forever 1.60.1** in one archive (interfaces **120100**,
-**120105**, and **16001**). It will not load on the
-12.0.x client. See the [release notes](../changelog) for Forever feature limits.
+QUI 5.5.7-beta1 supports **Retail 12.1.7** and experimental **WoW Forever 1.60.1**
+in one archive (interfaces **120107** and **16001**). See the
+[release notes](../changelog) for Forever feature limits.
 
 {: .note }
-Select **Beta version 5.5.6-beta4** for live, PTR, or Forever. The same archive
-supports all three clients; install it into the client folder you will launch.
+Select **Beta version 5.5.7-beta1** and install it in the Retail or Forever client folder you will launch.
 
 ## Fastest Option: Addon Manager
 
@@ -27,11 +25,11 @@ For most players, the easiest path is an addon manager.
 
 ## Manual Install
 
-1. Download **5.5.6-beta4** from one of these sources:
-   - [GitHub Release](https://github.com/zol-wow/QUI/releases/tag/v5.5.6-beta4)
+1. Download **5.5.7-beta1** from one of these sources.
+   - [GitHub Release](https://github.com/zol-wow/QUI/releases/tag/v5.5.7-beta1)
    - [CurseForge](https://www.curseforge.com/wow/addons/qui-community-edition)
 2. Extract the downloaded zip file.
-3. Copy every top-level `QUI*` folder from the zip into the target client's `Interface\AddOns\` directory. Use the installation folder for the live, PTR, or Forever client you will launch.
+3. Copy every top-level `QUI*` folder from the zip into the target client's `Interface\AddOns\` directory. Use the installation folder for the Retail or Forever client you will launch.
 4. Make sure the folder structure is correct -- `QUI.toc` should be directly inside `Interface\AddOns\QUI\`, `QUI_Options.toc` should be directly inside `Interface\AddOns\QUI_Options\`, and the other `QUI_*` folders should sit beside them.
 
 {: .important }

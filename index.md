@@ -7,26 +7,18 @@ nav_order: 1
 # QUI Documentation
 {: .fs-9 }
 
-A modular World of Warcraft UI suite for Midnight 12.1 live, Midnight 12.1.5 PTR, and experimental WoW Forever 1.60.1 that you can install, understand, and tune from one settings experience.
+A modular World of Warcraft UI suite for Retail 12.1.7 and experimental WoW Forever 1.60.1 that you can install, understand, and tune from one settings experience.
 {: .fs-6 .fw-300 }
 
-**Current Release: 5.5.6-beta4**
+**Current Release: 5.5.7-beta1**
 {: .label .label-purple }
 
 {: .note }
-**Beta 5.5.6-beta4 supports WoW Retail and WoW Forever.**
-TradeSkillMaster's settings window now opens while QUI Chat is enabled, and
-each module's Enable switch matches its sidebar switch when the module's addon
-is disabled for the current character.
-Unit-frame castbars now update their progress and countdown when damage delays
-a cast or changes channel timing. Long boss casts keep their elapsed time when
-refreshed.
-Forever action bars automatically upgrade newly learned spell ranks by default,
-while preserving deliberately lower ranks. The spell picker hides lower ranks,
-and filled bars use matching rounded borders. This beta also fixes spellbook
-controls, empty bag slots, character surnames, quest-interaction cast labels,
-and a Reminders Journal error. It retains all features and fixes from stable 5.5.5.
-One archive supports interfaces **120100**, **120105**, and **16001**.
+**Beta 5.5.7-beta1 supports Retail 12.1.7 and experimental WoW Forever 1.60.1.**
+It starts the 5.5.7 beta cycle with the same addon behavior as stable 5.5.6.
+Forever action bars can automatically upgrade newly learned spell ranks, and
+unit-frame castbars track changes to cast and channel timing.
+One archive supports interfaces **120107** and **16001**.
 See the [release notes](changelog) for cumulative changes and client-specific
 limits.
 

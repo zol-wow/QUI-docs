@@ -6,15 +6,20 @@ nav_order: 5
 
 # Changelog
 
-This page summarizes the user-facing changes in the current beta and previous stable releases. For every release entry and technical fix, see the full [CHANGELOG.md](https://github.com/zol-wow/QUI/blob/beta/CHANGELOG.md).
+This page summarizes the current beta and previous stable releases. For every release entry and technical fix, see the full [CHANGELOG.md](https://github.com/zol-wow/QUI/blob/beta/CHANGELOG.md).
 
-## Current Release: 5.5.6-beta4
+## Current Release: 5.5.7-beta1
 
-> **Beta release.** QUI supports WoW Retail and WoW Forever.
+> **Beta release.** One download supports Retail 12.1.7 and experimental WoW
+> Forever 1.60.1 (interfaces 120107 and 16001).
 
-QUI 5.5.6-beta4 continues the beta cycle started from stable 5.5.5 in beta1.
-It retains all features and fixes listed below. One archive supports interfaces
-120100, 120105, and 16001.
+QUI 5.5.7-beta1 starts the next beta cycle with the same addon behavior as
+stable 5.5.6. It retains all the features and fixes listed below.
+
+## v5.5.6
+
+> **Stable release.** One download supports Retail 12.1.7 and experimental WoW
+> Forever 1.60.1 (interfaces 120107 and 16001).
 
 ### Added
 
@@ -51,6 +56,14 @@ It retains all features and fixes listed below. One archive supports interfaces
 - Opening the Reminders Journal no longer attempts to restore invalid tier zero.
 - Quest-interaction cast and channel bars show localized **Opening** instead of
   the internal **Opening - No Text** label, while preserving descriptive text.
+- Prevent protected cooldown values from causing Lua errors in action bars,
+  the cursor reticle, and action-button glows.
+- Keep QUI's AceDB and LibRangeCheck fixes active when another addon loads
+  an older copy first. Update LibSharedMedia to report rejected media assets.
+
+## v5.5.6-beta4
+
+The published 5.5.6-beta4 archive supports interfaces 120100, 120105, and 16001.
 
 ## v5.5.5
 
