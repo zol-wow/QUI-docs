@@ -10,11 +10,8 @@ This page summarizes the user-facing changes on Alpha and in the integrated Beta
 
 ## Current Release: 5.5.0-ptr-alpha10
 
-{: .warning }
-**Alpha branch targets: WoW 12.1.7 PTR and WoW Forever 1.60.1.** The branch's manifests declare interfaces 120107 and 16001. Forever support is experimental.
-
-QUI 5.5.0-ptr-alpha10 includes the 5.3.2 beta updates through beta9, current
-Forever build 70205 compatibility, and native-window skinning fixes. Earlier
+QUI 5.5.0-ptr-alpha10 includes the 5.3.2 beta updates through beta9, Forever
+build 70205 compatibility, and native-window skinning fixes. Earlier
 Forever features and cumulative PTR and stable improvements remain included
 below.
 
@@ -23,22 +20,77 @@ Back up your `WTF` folder before updating. Manual installs must copy every `QUI*
 
 ## Unreleased Alpha Integration
 
-The Alpha branch includes Beta updates through **5.5.6-beta1** and stable
-**5.5.5**, including shared background controls, bag window color overrides,
-optional level difficulty colors, Forever last-name controls, castbar label
-fallbacks, and unit-frame text anchors above the power bar. Earlier Beta fixes
-remain included. The Beta and stable entries below are their release history;
-these integrated changes have not been published as a new Alpha release.
+Alpha incorporates stable **5.5.6** and Beta updates through **5.5.7-beta1**.
+These updates include automatic Forever action-bar spell-rank upgrades, castbar
+timing corrections, module switch synchronization, and the TradeSkillMaster
+settings fix.
 
-The latest published Alpha release remains **5.5.0-ptr-alpha10** and predates
-the branch's 12.1.7 PTR corpus refresh. Retail API documentation and FrameXML
-now use PTR build **12.1.7.70740**; Forever remains at **1.60.1.70790**.
-Mail window styling retains Alpha's native page buttons and instance refreshes,
-including newly populated inbox rows and opened-mail attachments.
+The branch targets **WoW 12.2.0 PTR** and experimental **WoW Forever 1.60.1
+PTR** (interfaces 120200 and 16001). The API documentation and FrameXML use
+Retail build **12.2.0.71269** and Forever build **1.60.1.71091**.
 
-Empty bag slots retain QUI's background after native appearance refreshes.
-The minimap's external-event shortcut stays in QUI's position through PTR event
-and scale updates and returns to Blizzard's layout when QUI releases it.
+Alpha retains the bank-cache migration for changing bag IDs, mail paging and
+refresh skinning, and trainer money styling. Empty bag slots retain QUI's
+background after native refreshes. The minimap's external-event shortcut
+retains QUI's position through native updates and returns to Blizzard's layout
+when QUI releases it.
+
+## v5.5.7-beta1
+
+> **Beta release.** One download supports Retail 12.1.7 and experimental WoW
+> Forever 1.60.1 (interfaces 120107 and 16001).
+
+QUI 5.5.7-beta1 starts the next beta cycle with the same addon behavior as
+stable 5.5.6. It retains all the features and fixes listed below.
+
+## v5.5.6
+
+> **Stable release.** One download supports Retail 12.1.7 and experimental WoW
+> Forever 1.60.1 (interfaces 120107 and 16001).
+
+### Added
+
+- Forever action bars automatically replace the previous highest spell rank
+  when a higher rank is learned. **Auto-upgrade Spell Ranks** is enabled by
+  default; deliberately lower ranks, macros, and items are preserved. Changes
+  wait until you leave combat and your cursor is empty.
+
+### Improved
+
+- The Cooldown Manager spell picker hides lower spell ranks. Existing saved
+  selections keep their assigned IDs.
+- Filled bars use rounded borders on Retail and Forever, including swing
+  timers and thicker border settings.
+
+### Fixed
+
+- TradeSkillMaster's settings window opens while QUI Chat is enabled instead
+  of failing with an assertion error and an empty page.
+- A module's **Enable** switch on its settings page, in search results, and in
+  the setup wizard matches its sidebar switch when the module's addon is
+  disabled for the current character.
+- Turning a module on or off from search results or the setup wizard also
+  enables or disables its addon for the current character, as the sidebar
+  switch does.
+- Unit-frame castbars on Retail and Forever update their progress, countdown,
+  and finish time when damage delays a cast or changes channel timing.
+- Refreshing boss casts longer than five seconds preserves their elapsed time
+  instead of restarting the displayed duration.
+- Empty bag and bank slots retain QUI styling instead of native background art.
+- The spellbook filter dropdown uses QUI styling, and the expand/collapse
+  control fits within its header.
+- The Forever character panel includes the player's surname.
+- Opening the Reminders Journal no longer attempts to restore invalid tier zero.
+- Quest-interaction cast and channel bars show localized **Opening** instead of
+  the internal **Opening - No Text** label, while preserving descriptive text.
+- Prevent protected cooldown values from causing Lua errors in action bars,
+  the cursor reticle, and action-button glows.
+- Keep QUI's AceDB and LibRangeCheck fixes active when another addon loads
+  an older copy first. Update LibSharedMedia to report rejected media assets.
+
+## v5.5.6-beta4
+
+The published 5.5.6-beta4 archive supports interfaces 120100, 120105, and 16001.
 
 ## v5.5.6-beta1
 

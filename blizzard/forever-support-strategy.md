@@ -7,26 +7,39 @@ acceptance plans and implementation state are not current release requirements.
 
 QUI source inspected: Alpha `ee58125e01f7b1da4d6e967a4d375ee914691c1d`.
 
-**Alpha uses one QUI codebase, two isolated client corpora, and one archive declaring Retail 12.1.7 PTR and experimental Forever 1.60.1 (interfaces 120107 and 16001). Client-specific changes remain limited to documented API, bank, library, resource, and profile differences.**
+**Unreleased Alpha targets Retail 12.2.0 PTR and experimental Forever 1.60.1 PTR
+(interfaces 120200 and 16001).** Alpha uses one codebase and two isolated client
+corpora.
 
-## Unreleased Alpha integration — November 7
+## Unreleased Alpha integration
 
-Alpha includes Beta updates through 5.5.6-beta1 and stable 5.5.5. Retail now uses
-the **12.1.7.70740** PTR snapshot at
+Alpha incorporates stable 5.5.6 and Beta updates through 5.5.7-beta1. The
+latest published Alpha release is 5.5.0-ptr-alpha10.
+
+| Client | Upstream branch | Build | Pin | Interface files | Generated API Lua files |
+| --- | --- | --- | --- | ---: | ---: |
+| Retail PTR | `ptr2` | 12.2.0.71269 | [`74ed16a8`](https://github.com/Gethe/wow-ui-source/tree/74ed16a8532cde358ea16129af4d0af5678182a6) | 4,113 | 656 |
+| Forever PTR | `forever_ptr` | 1.60.1.71091 | [`2883784e`](https://github.com/Gethe/wow-ui-source/tree/2883784ea521077a6ec102d798314653dfc5854e) | 4,500 | 642 |
+
+Each pin supplies its client's FrameXML, generated API documentation, taint
+index, and LuaLS definitions. Alpha retains bank-cache invalidation when the
+native tab layout changes, native mail paging and refresh handlers, and
+styling for the trainer's money frame.
+
+## November 7 Alpha corpus refresh and compatibility fixes
+
+This integration included Beta updates through 5.5.6-beta1 and stable 5.5.5.
+Retail used the **12.1.7.70740** PTR snapshot at
 [`e927c305`](https://github.com/Gethe/wow-ui-source/tree/e927c305f67ed6b3b460bc00d0c39055747b9119),
-while Forever advances to **1.60.1.70790** at
+while Forever advanced to **1.60.1.70790** at
 [`eac30af5`](https://github.com/Gethe/wow-ui-source/tree/eac30af597e5aaa43a60f6675ef5fdcea100375f).
-The latest published Alpha release remains **5.5.0-ptr-alpha10**; this
-integration does not publish a new archive. The dated receipts below describe
-their original channel snapshots and validation, including stable's separate
-Retail snapshot.
 
-The November 7 PTR refresh updates the paired API-documentation and FrameXML
+The November 7 PTR refresh updated the paired API-documentation and FrameXML
 mirrors from the same pinned source: 647 generated Lua documents and 4,625
 Interface files. Relative to build 70424, it changes 31 API documents and adds
 one; the full Interface mirror changes 323 files, adds 56, and removes four.
 The Retail taint index and LuaLS definitions are regenerated from that snapshot.
-Forever's isolated corpus remains unchanged. These reference updates do not
+Forever's isolated corpus stayed at 1.60.1.70790. These reference updates do not
 establish native gameplay or combat compatibility.
 
 A native-source replay identified an empty-bag-slot styling incompatibility:
@@ -70,6 +83,28 @@ rebuilt. These checks do not establish native rendering or combat acceptance.
 
 The published Alpha release remains 5.5.0-ptr-alpha10; this branch refresh does
 not publish a new archive. The October 16 Retail snapshot below is historical.
+
+## December 1 stable and Beta corpus refresh
+
+Retail follows **12.1.7.71238** on `live`, pinned to
+[`978ef21c`](https://github.com/Gethe/wow-ui-source/tree/978ef21c3a9f4427064bea2bc5175aba034518b6).
+Forever follows **1.60.1.71139** on `forever`, pinned to
+[`d9c22e32`](https://github.com/Gethe/wow-ui-source/tree/d9c22e32cb240afb82bb2ecefbb78ef935333f59).
+The mirrors match the pinned file sets and bytes. Retail has 4,607 Interface
+files and 649 generated API documents. Forever has 4,500 Interface files and
+642 generated API documents. Each client's taint API index, LuaLS definitions,
+and isolated FrameXML graph were rebuilt from its own snapshot.
+
+Retail now documents character bank bag IDs 6–14 and account bank bag IDs 15–23,
+matching Forever. Both clients expose inbox pagination through child buttons and
+Mail refresh through mixin methods. Retail exposes the trainer's money frame
+through `ClassTrainerFrame.money`. The headless fixtures use the new native
+surfaces. The legacy mirror timer fixture retains its Classic FrameXML from
+the November 5 Retail pin. Native client testing remains pending.
+
+This audit found that a previous Retail bank cache could show old tabs 4 and
+5 as tabs 1 and 2 after the ID shift. The audited Mail and Retail trainer
+skinners still targeted the previous globals.
 
 ## Stable 5.5.4 — November 5 corpus snapshots and compatibility fixes
 
