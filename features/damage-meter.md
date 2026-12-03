@@ -7,8 +7,8 @@ nav_order: 21
 
 # Damage Meter
 
-QUI provides native-backed damage meter windows on Midnight 12.1.7 PTR
-and experimental WoW Forever 1.60.1. Windows support Layout Mode placement,
+QUI provides native-backed damage meter windows on Midnight 12.2.0 PTR
+and experimental WoW Forever 1.60.1 PTR. Windows support Layout Mode placement,
 selectable views, row breakdowns, and per-window appearance controls.
 
 ## How to Enable

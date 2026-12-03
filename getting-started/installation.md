@@ -7,10 +7,10 @@ nav_order: 1
 
 # Installation
 
-The Alpha branch targets **World of Warcraft Midnight 12.1.7 PTR** and experimental
-**WoW Forever 1.60.1**, using the same archive. See the [alpha release notes](../changelog)
-for Forever feature limits. The latest published Alpha release is still
-**5.5.0-ptr-alpha10**, which predates the branch's 12.1.7 PTR corpus refresh.
+The unreleased Alpha branch targets **World of Warcraft Midnight 12.2.0 PTR**
+and experimental **WoW Forever 1.60.1 PTR** (interfaces **120200** and **16001**).
+The latest published Alpha release, **5.5.0-ptr-alpha10**, predates those targets.
+See the [Alpha release notes](../changelog) for client-specific details.
 
 ## Fastest Option: Addon Manager
 

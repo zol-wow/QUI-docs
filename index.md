@@ -7,22 +7,20 @@ nav_order: 1
 # QUI Documentation
 {: .fs-9 }
 
-A modular World of Warcraft UI suite for Midnight 12.1.7 PTR and WoW Forever 1.60.1 that you can install, understand, and tune from one settings experience.
+A modular World of Warcraft UI suite for Midnight 12.2.0 PTR and WoW Forever 1.60.1 PTR that you can install, understand, and tune from one settings experience.
 {: .fs-6 .fw-300 }
 
 **Current Release: 5.5.0-ptr-alpha10**
 {: .label .label-purple }
 
 {: .warning }
-**Alpha testing: WoW 12.1.7 PTR and WoW Forever 1.60.1 (interfaces 120107 and 16001).** Forever support is experimental, with bank, group-frame, and swing-timer support. See the [release notes](changelog) for changes and client-specific features.
+**Unreleased Alpha targets WoW 12.2.0 PTR and experimental WoW Forever
+1.60.1 PTR** (interfaces 120200 and 16001). The published Alpha10 archive
+predates this update.
 
-The Alpha branch includes Beta updates through 5.5.6-beta1 and stable 5.5.5,
-including shared background controls, bag window color overrides, optional
-level difficulty colors, Forever last-name controls, castbar label fallbacks,
-and unit-frame text anchors above the power bar. Earlier Beta fixes remain
-included. These changes are unreleased on Alpha; the latest published Alpha
-release remains 5.5.0-ptr-alpha10 and predates the branch's 12.1.7 PTR corpus
-refresh.
+The branch includes stable 5.5.6 and Beta updates through 5.5.7-beta1, including
+automatic Forever spell-rank upgrades and castbars that track changes to cast
+and channel timing. See the [release notes](changelog) for the full history.
 
 [Get Started](getting-started/){: .btn .btn-primary .fs-5 .mb-4 .mb-md-0 .mr-2 }
 [Explore Features](features/){: .btn .fs-5 .mb-4 .mb-md-0 .mr-2 }
