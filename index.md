@@ -10,17 +10,18 @@ nav_order: 1
 A modular World of Warcraft UI suite for Midnight 12.2.0 PTR and WoW Forever 1.60.1 PTR that you can install, understand, and tune from one settings experience.
 {: .fs-6 .fw-300 }
 
-**Current Release: 5.5.0-ptr-alpha10**
+**Current Release: 5.6.0-alpha1**
 {: .label .label-purple }
 
 {: .warning }
-**Unreleased Alpha targets WoW 12.2.0 PTR and experimental WoW Forever
-1.60.1 PTR** (interfaces 120200 and 16001). The published Alpha10 archive
-predates this update.
+**Alpha 5.6.0-alpha1 targets WoW 12.2.0 PTR and experimental WoW Forever
+1.60.1 PTR** in one archive (interfaces 120200 and 16001).
 
-The branch includes stable 5.5.6 and Beta updates through 5.5.7-beta1, including
+The release includes stable 5.5.6 and Beta updates through 5.5.7-beta1, including
 automatic Forever spell-rank upgrades and castbars that track changes to cast
-and channel timing. See the [release notes](changelog) for the full history.
+and channel timing. Cooldown Manager preserves its layout when Retail PTR
+restricts access to native frames and resumes updates when access returns.
+See the [release notes](changelog) for the full history.
 
 [Get Started](getting-started/){: .btn .btn-primary .fs-5 .mb-4 .mb-md-0 .mr-2 }
 [Explore Features](features/){: .btn .fs-5 .mb-4 .mb-md-0 .mr-2 }

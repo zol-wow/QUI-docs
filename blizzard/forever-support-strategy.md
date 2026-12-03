@@ -7,14 +7,13 @@ acceptance plans and implementation state are not current release requirements.
 
 QUI source inspected: Alpha `ee58125e01f7b1da4d6e967a4d375ee914691c1d`.
 
-**Unreleased Alpha targets Retail 12.2.0 PTR and experimental Forever 1.60.1 PTR
-(interfaces 120200 and 16001).** Alpha uses one codebase and two isolated client
-corpora.
+**Alpha 5.6.0-alpha1 targets Retail 12.2.0 PTR and experimental Forever 1.60.1
+PTR (interfaces 120200 and 16001).** Alpha uses one codebase and two isolated
+client corpora.
 
-## Unreleased Alpha integration
+## Alpha 5.6.0-alpha1
 
-Alpha incorporates stable 5.5.6 and Beta updates through 5.5.7-beta1. The
-latest published Alpha release is 5.5.0-ptr-alpha10.
+Alpha incorporates stable 5.5.6 and Beta updates through 5.5.7-beta1.
 
 | Client | Upstream branch | Build | Pin | Interface files | Generated API Lua files |
 | --- | --- | --- | --- | ---: | ---: |
@@ -25,6 +24,11 @@ Each pin supplies its client's FrameXML, generated API documentation, taint
 index, and LuaLS definitions. Alpha retains bank-cache invalidation when the
 native tab layout changes, native mail paging and refresh handlers, and
 styling for the trainer's money frame.
+
+Retail PTR adds access restrictions to native Cooldown Manager frames and spell
+overlay events. QUI keeps the previous layout during restricted scans, leaves
+Blizzard's proc alerts available, and refreshes the layout and spell glows
+when access returns.
 
 ## November 7 Alpha corpus refresh and compatibility fixes
 
@@ -81,8 +85,8 @@ analyses and lint. Both mirrors match pinned upstream bytes, and all Retail
 generated files reproduce byte for byte. The isolated Retail FrameXML graph was
 rebuilt. These checks do not establish native rendering or combat acceptance.
 
-The published Alpha release remains 5.5.0-ptr-alpha10; this branch refresh does
-not publish a new archive. The October 16 Retail snapshot below is historical.
+The published Alpha at the time was 5.5.0-ptr-alpha10. The October 17 refresh
+stayed on the branch.
 
 ## December 1 stable and Beta corpus refresh
 
