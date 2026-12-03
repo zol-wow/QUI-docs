@@ -8,26 +8,24 @@ nav_order: 5
 
 This page summarizes the user-facing changes on Alpha and in the integrated Beta and stable releases. For every release entry and technical fix, see the full [CHANGELOG.md](https://github.com/zol-wow/QUI/blob/alpha/CHANGELOG.md).
 
-## Current Release: 5.5.0-ptr-alpha10
-
-QUI 5.5.0-ptr-alpha10 includes the 5.3.2 beta updates through beta9, Forever
-build 70205 compatibility, and native-window skinning fixes. Earlier
-Forever features and cumulative PTR and stable improvements remain included
-below.
+## Current Release · 5.6.0-alpha1
 
 {: .important }
 Back up your `WTF` folder before updating. Manual installs must copy every `QUI*` folder from the release zip into `Interface\AddOns\`.
-
-## Unreleased Alpha Integration
 
 Alpha incorporates stable **5.5.6** and Beta updates through **5.5.7-beta1**.
 These updates include automatic Forever action-bar spell-rank upgrades, castbar
 timing corrections, module switch synchronization, and the TradeSkillMaster
 settings fix.
 
-The branch targets **WoW 12.2.0 PTR** and experimental **WoW Forever 1.60.1
+One archive targets **WoW 12.2.0 PTR** and experimental **WoW Forever 1.60.1
 PTR** (interfaces 120200 and 16001). The API documentation and FrameXML use
 Retail build **12.2.0.71269** and Forever build **1.60.1.71091**.
+
+On Retail PTR, Cooldown Manager preserves its last layout when Blizzard
+restricts access to native cooldown and aura frames. It retries when access
+returns. Native proc alerts remain available during restrictions, and QUI
+refreshes its spell glows when restricted overlay data becomes accessible.
 
 Alpha retains the bank-cache migration for changing bag IDs, mail paging and
 refresh skinning, and trainer money styling. Empty bag slots retain QUI's
