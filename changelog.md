@@ -6,7 +6,15 @@ nav_order: 5
 
 # Changelog
 
-This page summarizes published stable releases. For every release entry and technical fix, see the full [CHANGELOG.md](https://github.com/zol-wow/QUI/blob/main/CHANGELOG.md).
+This page summarizes upcoming changes and published stable releases. For every release entry and technical fix, see the full [CHANGELOG.md](https://github.com/zol-wow/QUI/blob/main/CHANGELOG.md).
+
+## Unreleased
+
+### Fixed
+
+- On Retail 12.1.7, keep the detached Blizzard minimap header from appearing
+  in the center of the screen when entering the world. The Blizzard header
+  remains available when QUI's minimap is disabled.
 
 ## Current Release: 5.5.6
 
