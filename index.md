@@ -10,11 +10,11 @@ nav_order: 1
 A modular World of Warcraft UI suite for Midnight 12.2.0 PTR and WoW Forever 1.60.1 PTR that you can install, understand, and tune from one settings experience.
 {: .fs-6 .fw-300 }
 
-**Current Release: 5.6.0-alpha1**
+**Current Release: 5.6.0-alpha2**
 {: .label .label-purple }
 
 {: .warning }
-**Alpha 5.6.0-alpha1 targets WoW 12.2.0 PTR and experimental WoW Forever
+**Alpha 5.6.0-alpha2 targets WoW 12.2.0 PTR and experimental WoW Forever
 1.60.1 PTR** in one archive (interfaces 120200 and 16001).
 
 The release includes stable 5.5.6 and Beta updates through 5.5.7-beta1, including
