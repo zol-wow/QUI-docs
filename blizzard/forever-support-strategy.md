@@ -7,7 +7,7 @@ acceptance plans and implementation state are not current release requirements.
 
 QUI source inspected: Alpha `ee58125e01f7b1da4d6e967a4d375ee914691c1d`.
 
-**Alpha 5.6.0-alpha2 targets Retail 12.2.0 PTR and experimental Forever 1.60.1
+**Alpha 5.6.0-alpha3 targets Retail 12.2.0 PTR and experimental Forever 1.60.1
 PTR (interfaces 120200 and 16001).** Alpha uses one codebase and two isolated
 client corpora.
 
