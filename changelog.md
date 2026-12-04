@@ -8,13 +8,22 @@ nav_order: 5
 
 This page summarizes the user-facing changes on Alpha and in the integrated Beta and stable releases. For every release entry and technical fix, see the full [CHANGELOG.md](https://github.com/zol-wow/QUI/blob/alpha/CHANGELOG.md).
 
-## Current Release · 5.6.0-alpha2
+## Current Release · 5.6.0-alpha3
 
 {: .important }
 Back up your `WTF` folder before updating. Manual installs must copy every `QUI*` folder from the release zip into `Interface\AddOns\`.
 
 One archive targets **WoW 12.2.0 PTR** and experimental **WoW Forever 1.60.1
 PTR** (interfaces 120200 and 16001).
+
+- Cooldown Manager keeps its anchor chain in place when you summon or dismiss
+  a pet in combat. Tracked Buff Icons can appear and expire while layout
+  changes are restricted. Rows may have gaps while those restrictions are active.
+- Action-button proc glows recover when a reused glow frame becomes accessible.
+- Tooltip cursor follow, tooltip styling, and Quick Salvage handle temporary
+  tooltip restrictions without forbidden-object errors.
+
+## v5.6.0-alpha2
 
 - Cooldown Manager skips restricted native frames during layout scans and
   safely handles restricted tooltips, keypress highlights, and proc glows.
