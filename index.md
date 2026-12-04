@@ -10,12 +10,13 @@ nav_order: 1
 A modular World of Warcraft UI suite for Retail 12.1.7 and experimental WoW Forever 1.60.1 that you can install, understand, and tune from one settings experience.
 {: .fs-6 .fw-300 }
 
-**Current Release: 5.5.7-beta1**
+**Current Release: 5.5.7-beta2**
 {: .label .label-purple }
 
 {: .note }
-**Beta 5.5.7-beta1 supports Retail 12.1.7 and experimental WoW Forever 1.60.1.**
-It starts the 5.5.7 beta cycle with the same addon behavior as stable 5.5.6.
+**Beta 5.5.7-beta2 supports Retail 12.1.7 and experimental WoW Forever 1.60.1.**
+It fixes a detached minimap header that could appear in the center of the screen
+when entering the world on Retail.
 Forever action bars can automatically upgrade newly learned spell ranks, and
 unit-frame castbars track changes to cast and channel timing.
 One archive supports interfaces **120107** and **16001**.
