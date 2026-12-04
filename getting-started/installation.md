@@ -7,12 +7,12 @@ nav_order: 1
 
 # Installation
 
-QUI 5.5.7 supports **Retail 12.1.7** and experimental **WoW Forever 1.60.1**
+QUI 5.5.8-beta1 supports **Retail 12.1.7** and experimental **WoW Forever 1.60.1**
 in one archive (interfaces **120107** and **16001**). See the
 [release notes](../changelog) for Forever feature limits.
 
 {: .note }
-Select **Stable version 5.5.7** and install it in the Retail or Forever client folder you will launch.
+Select **Beta version 5.5.8-beta1** and install it in the Retail or Forever client folder you will launch.
 
 ## Fastest Option: Addon Manager
 
@@ -20,13 +20,13 @@ For most players, the easiest path is an addon manager.
 
 1. Open the **CurseForge** or **WoWUp** application.
 2. Search for **"QUI Community Edition"**.
-3. Select the **Stable** release channel and click **Install**.
+3. Select the **Beta** release channel and click **Install**.
 4. The app handles updates automatically.
 
 ## Manual Install
 
-1. Download **5.5.7** from one of these sources.
-   - [GitHub Release](https://github.com/zol-wow/QUI/releases/tag/v5.5.7)
+1. Download **5.5.8-beta1** from one of these sources.
+   - [GitHub Release](https://github.com/zol-wow/QUI/releases/tag/v5.5.8-beta1)
    - [CurseForge](https://www.curseforge.com/wow/addons/qui-community-edition)
 2. Extract the downloaded zip file.
 3. Copy every top-level `QUI*` folder from the zip into the target client's `Interface\AddOns\` directory. Use the installation folder for the Retail or Forever client you will launch.
