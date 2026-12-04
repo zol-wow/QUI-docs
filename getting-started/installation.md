@@ -7,7 +7,7 @@ nav_order: 1
 
 # Installation
 
-QUI **5.6.0-alpha1** targets **World of Warcraft Midnight 12.2.0 PTR**
+QUI **5.6.0-alpha2** targets **World of Warcraft Midnight 12.2.0 PTR**
 and experimental **WoW Forever 1.60.1 PTR** in one archive (interfaces
 **120200** and **16001**).
 See the [Alpha release notes](../changelog) for client-specific details.
@@ -19,13 +19,13 @@ For most players, the easiest path is an addon manager.
 1. Open the **CurseForge** or **WoWUp** application.
 2. Search for **"QUI Community Edition"**.
 3. Select the **Alpha** release channel for your target client and click **Install**.
-4. The app handles updates automatically. If it does not list **5.6.0-alpha1**
+4. The app handles updates automatically. If it does not list **5.6.0-alpha2**
    for your client, use the GitHub ZIP below.
 
 ## Manual Install
 
-1. Download **5.6.0-alpha1** from the
-   [GitHub Release](https://github.com/zol-wow/QUI/releases/tag/v5.6.0-alpha1).
+1. Download **5.6.0-alpha2** from the
+   [GitHub Release](https://github.com/zol-wow/QUI/releases/tag/v5.6.0-alpha2).
    You can also check the [CurseForge files](https://www.curseforge.com/wow/addons/qui-community-edition/files/all) for this version.
 2. Extract the downloaded zip file.
 3. Copy every top-level `QUI*` folder from the zip into the target client's `Interface\AddOns\` directory. Use the installation folder for the PTR or Forever client you will launch.
