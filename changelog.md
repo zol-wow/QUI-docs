@@ -6,17 +6,22 @@ nav_order: 5
 
 # Changelog
 
-This page summarizes upcoming changes and published stable releases. For every release entry and technical fix, see the full [CHANGELOG.md](https://github.com/zol-wow/QUI/blob/main/CHANGELOG.md).
+This page summarizes published stable releases. For every release entry and technical fix, see the full [CHANGELOG.md](https://github.com/zol-wow/QUI/blob/main/CHANGELOG.md).
 
-## Unreleased
+## Current Release: 5.5.7
+
+> **Stable release.** One download supports Retail 12.1.7 and experimental WoW
+> Forever 1.60.1 (interfaces 120107 and 16001).
 
 ### Fixed
 
 - On Retail 12.1.7, keep the detached Blizzard minimap header from appearing
-  in the center of the screen when entering the world. The Blizzard header
-  remains available when QUI's minimap is disabled.
+  in the center of the screen when entering the world with QUI's minimap
+  enabled.
+- Hide the previous QUI zone label when switching to a profile that disables
+  QUI's minimap.
 
-## Current Release: 5.5.6
+## v5.5.6
 
 > **Stable release.** One download supports Retail 12.1.7 and experimental WoW
 > Forever 1.60.1 (interfaces 120107 and 16001).
