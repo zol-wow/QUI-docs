@@ -7,7 +7,7 @@ acceptance plans and implementation state are not current release requirements.
 
 QUI source inspected: Alpha `ee58125e01f7b1da4d6e967a4d375ee914691c1d`.
 
-**Stable QUI 5.5.6 uses one codebase, two isolated client corpora, and one archive for Retail 12.1.7 and experimental WoW Forever 1.60.1 (interfaces 120107 and 16001). Client-specific changes remain limited to documented API, bank, library, resource, and profile differences.**
+**Stable QUI 5.5.7 uses one codebase, two isolated client corpora, and one archive for Retail 12.1.7 and experimental WoW Forever 1.60.1 (interfaces 120107 and 16001). Client-specific changes remain limited to documented API, bank, library, resource, and profile differences.**
 
 ## December 1 corpus refresh receipt
 
