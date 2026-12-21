@@ -10,13 +10,17 @@ nav_order: 1
 A modular World of Warcraft UI suite for Retail 12.1.7 and experimental WoW Forever 1.60.1 that you can install, understand, and tune from one settings experience.
 {: .fs-6 .fw-300 }
 
-**Current Release: 5.5.8-beta1**
+**Current Release: 5.5.8-beta2**
 {: .label .label-purple }
 
 {: .note }
-**Beta 5.5.8-beta1 supports Retail 12.1.7 and experimental WoW Forever 1.60.1.**
-Forever action bars can automatically upgrade newly learned spell ranks, and
-unit-frame castbars track changes to cast and channel timing.
+**Beta 5.5.8-beta2 supports Retail 12.1.7 and experimental WoW Forever 1.60.1.**
+This beta expands Group Frames with independent party and raid toggles,
+friendly boss frames, live pet frames, multi-type dispel icons, custom role,
+class, and melee/ranged DPS ordering, health fading, status indicators, missing
+tracked buff reminders, settings undo/redo, and opt-in nickname sharing, along
+with combat aura, click-cast, chat, action-bar, nameplate, slider, and micro
+menu fixes.
 One archive supports interfaces **120107** and **16001**.
 See the [release notes](changelog) for cumulative changes and client-specific
 limits.
