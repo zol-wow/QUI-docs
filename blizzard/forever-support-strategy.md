@@ -7,9 +7,36 @@ acceptance plans and implementation state are not current release requirements.
 
 QUI source inspected: Alpha `ee58125e01f7b1da4d6e967a4d375ee914691c1d`.
 
-**Alpha 5.6.0-alpha3 targets Retail 12.2.0 PTR and experimental Forever 1.60.1
-PTR (interfaces 120200 and 16001).** Alpha uses one codebase and two isolated
-client corpora.
+## December 22 Alpha PTR corpus refresh
+
+Alpha targets Retail 12.2.0 PTR and experimental Forever 1.60.2 PTR
+(interfaces 120200 and 16002). Each client has its own FrameXML snapshot,
+generated API documents, taint index and LuaLS definitions.
+
+| Client | Upstream branch | Build | Pin | Interface files | Generated API Lua files |
+| --- | --- | --- | --- | ---: | ---: |
+| Retail PTR | `ptr2` | 12.2.0.71601 | [`a8c7d240`](https://github.com/Gethe/wow-ui-source/tree/a8c7d2407d7189ef471eba5a8b6057f14c15d174) | 4,211 | 656 |
+| Forever PTR | `forever_ptr` | 1.60.2.71567 | [`3b81db76`](https://github.com/Gethe/wow-ui-source/tree/3b81db7609867165b32032d9bc852a4ef6add27d) | 4,553 | 645 |
+
+Retail's taint index records function and argument capability requirements,
+return policies, structure fields and event payloads. The analyzer checks
+direct calls and stable local bindings. A known mismatch fails in strict
+paths. Unresolved tainted inputs go to review. Check the raw documentation
+when a wrapper, reassignment or unknown widget obscures the source.
+
+Retail's pandemic glow and early reminders use the alpha component of a
+color curve. Numeric duration curves supply Scalar and Format, while
+`SetAlpha` requires Color. Bar fills and desaturation use Scalar. Earlier
+clients keep their numeric curves and use Quantity tags where available.
+
+Forever's paginated bank grid starts character bag headers at slot 2 and
+account headers at slot 1. QUI uses the same boundary when clearing cached
+bags. Reused headers update their hover target and native click coordinates.
+The optional bank skin follows the grid's page updates. The taxi title moved
+to `NineSlice.Text`.
+
+Owned action buttons preserve the native flyout state reset on show. Both
+clients refresh tabard styling through `TabardFrameMixin:UpdateButtons`.
 
 ## Alpha 5.6.0-alpha1
 
