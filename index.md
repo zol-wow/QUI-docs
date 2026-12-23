@@ -7,20 +7,19 @@ nav_order: 1
 # QUI Documentation
 {: .fs-9 }
 
-A modular World of Warcraft UI suite for Midnight 12.2.0 PTR and WoW Forever 1.60.1 PTR that you can install, understand, and tune from one settings experience.
+A modular World of Warcraft UI suite for Midnight 12.2.0 PTR and WoW Forever 1.60.2 PTR that you can install, understand, and tune from one settings experience.
 {: .fs-6 .fw-300 }
 
-**Current Release: 5.6.0-alpha3**
+**Current Release: 5.6.0-alpha4**
 {: .label .label-purple }
 
 {: .warning }
-**Alpha 5.6.0-alpha3 targets WoW 12.2.0 PTR and experimental WoW Forever
-1.60.1 PTR** in one archive (interfaces 120200 and 16001).
+**Alpha 5.6.0-alpha4 targets WoW 12.2.0 PTR and experimental WoW Forever
+1.60.2 PTR** in one archive (interfaces 120200 and 16002).
 
-The release includes stable 5.5.6 and Beta updates through 5.5.7-beta1, including
-automatic Forever spell-rank upgrades and castbars that track changes to cast
-and channel timing. Cooldown Manager preserves its layout when Retail PTR
-restricts access to native frames and resumes updates when access returns.
+This build fixes character panel borders, restricted combat displays and
+Forever bank controls. Brewmaster Stagger shows the raw amount when the
+client restricts the information needed to calculate a percentage.
 See the [release notes](changelog) for the full history.
 
 [Get Started](getting-started/){: .btn .btn-primary .fs-5 .mb-4 .mb-md-0 .mr-2 }

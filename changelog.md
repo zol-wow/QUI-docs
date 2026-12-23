@@ -8,13 +8,30 @@ nav_order: 5
 
 This page summarizes the user-facing changes on Alpha and in the integrated Beta and stable releases. For every release entry and technical fix, see the full [CHANGELOG.md](https://github.com/zol-wow/QUI/blob/alpha/CHANGELOG.md).
 
-## Current Release · 5.6.0-alpha3
+## Current Release · 5.6.0-alpha4
 
 {: .important }
 Back up your `WTF` folder before updating. Manual installs must copy every `QUI*` folder from the release zip into `Interface\AddOns\`.
 
-One archive targets **WoW 12.2.0 PTR** and experimental **WoW Forever 1.60.1
-PTR** (interfaces 120200 and 16001).
+One archive targets **WoW 12.2.0 PTR** and experimental **WoW Forever 1.60.2
+PTR** (interfaces 120200 and 16002).
+
+- Switching back to Character from Reputation or Currency keeps the Blizzard
+  border and background from reappearing around the character model.
+- Unit frames, nameplates and Cooldown Manager handle restricted health values
+  when showing heal predictions, absorbs, execute highlights and combat bars.
+  Nameplates also keep raid markers visible when Blizzard restricts the icon index.
+- Power and missing-health text, totem timers and cooldown counts handle
+  restricted combat values. Brewmaster Stagger shows the raw amount when
+  the percentage is unavailable.
+- Damage Meter and resource bars keep valid fills when the client cannot
+  check a value’s permissions. Tooltips and icon overlays handle temporary
+  restrictions on Blizzard frames.
+- Forever bank tabs now use the correct bag slots when switching between
+  character and account storage or changing pages. The flight map title and
+  tabard controls follow Blizzard’s updated UI.
+
+## v5.6.0-alpha3
 
 - Cooldown Manager keeps its anchor chain in place when you summon or dismiss
   a pet in combat. Tracked Buff Icons can appear and expire while layout

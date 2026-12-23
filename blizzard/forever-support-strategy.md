@@ -5,11 +5,11 @@ Initial research date: 2026-09-17. Feature-port follow-up: 2026-09-18.
 Dated research receipts preserve the evidence available at each audit. Historical
 acceptance plans and implementation state are not current release requirements.
 
-QUI source inspected: Alpha `ee58125e01f7b1da4d6e967a4d375ee914691c1d`.
+QUI source inspected: Alpha `f9a0bf155afafe6474a2fdb4d800b73be83b8b62`.
 
 ## December 22 Alpha PTR corpus refresh
 
-Alpha targets Retail 12.2.0 PTR and experimental Forever 1.60.2 PTR
+Alpha 5.6.0-alpha4 targets Retail 12.2.0 PTR and experimental Forever 1.60.2 PTR
 (interfaces 120200 and 16002). Each client has its own FrameXML snapshot,
 generated API documents, taint index and LuaLS definitions.
 
