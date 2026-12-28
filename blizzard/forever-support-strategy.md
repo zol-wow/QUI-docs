@@ -115,6 +115,18 @@ rebuilt. These checks do not establish native rendering or combat acceptance.
 The published Alpha at the time was 5.5.0-ptr-alpha10. The October 17 refresh
 stayed on the branch.
 
+## December 27 Beta live client snapshots
+
+Retail [12.1.7.71586](https://github.com/Gethe/wow-ui-source/tree/1b7e7107d1f403ecbffa334516e711861f8eb15e)
+from `live` contains 4,609 Interface files and 650 generated API documents.
+Forever [1.60.1.71619](https://github.com/Gethe/wow-ui-source/tree/2b3f09328bec9bc7ccc08aa3a15090d0307d86ac)
+from `forever` contains 4,503 Interface files and 643 generated API documents.
+
+Both clients now document the `RequiresPlayerPositionAccess` precondition for
+`C_Navigation.GetDistance`. The function returns no values when access to the
+player's position on the current map is restricted. Retail also documents
+`C_BattleNet.IsSelf`. The release interfaces remain 120107 and 16001.
+
 ## December 1 stable and Beta corpus refresh
 
 Retail follows **12.1.7.71238** on `live`, pinned to
