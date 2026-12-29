@@ -8,13 +8,17 @@ nav_order: 5
 
 This page summarizes the current beta and previous releases. For every release entry and technical fix, see the full [CHANGELOG.md](https://github.com/zol-wow/QUI/blob/beta/CHANGELOG.md).
 
-## Current Release: 5.5.8-beta3
+## Current Release: 5.5.8-beta4
 
 > **Beta release.** One download supports Retail 12.1.7 and experimental WoW
 > Forever 1.60.1 (interfaces 120107 and 16001).
 
 ### Added
 
+- **Calendar skin.** Open **Appearance → Skinning → Skin Blizzard Frames**
+  and choose **Calendar (Req. Reload)**. It starts with your Friends skin
+  setting. You can now change it independently. Reload the UI to apply it
+  to the month view, event dialogs, guest lists, and invitations.
 - **Click-to-Edit** (top-right **Click to Edit** in `/qui`, or `/qui pick`):
   Click any live QUI element to open its setting. Alt-click cycles overlaps;
   Right-click or Esc cancels.
@@ -42,6 +46,13 @@ This page summarizes the current beta and previous releases. For every release e
 - **Party Interrupt Tracker** (**Gameplay > Combat > Party Interrupts**): Track
   party interrupt cooldowns with nameplate integration and live spell/timer
   updates.
+
+### Changed
+
+- Buttons, text fields, sliders, and dialogs now show more consistent feedback
+  when you press a control, focus a field, or encounter a disabled option.
+- Improved text contrast and alignment across skinned panels, including
+  character and Inspect windows. Group loot buttons now sit closer together.
 
 ### Performance
 
@@ -71,6 +82,12 @@ This page summarizes the current beta and previous releases. For every release e
 
 ### Fixed
 
+- Selected tabs follow Blizzard's active tab, and pressing a tab still shows
+  feedback after switching away and back.
+- List rows clear their hover highlight when hidden or reused. Group Finder
+  and PvP buttons keep the highlight during color changes.
+- Reputation and currency headers keep their expand and collapse symbols in
+  sync as you scroll or reopen a section.
 - **Inspect frame:** Fixed deferred combat blank titles, stale item-level
   flashes, Guild-tab sizing/background restores, and roster-swap tracking
   across chain pulls and unreadable GUIDs.
