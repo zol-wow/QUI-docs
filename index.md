@@ -10,17 +10,14 @@ nav_order: 1
 A modular World of Warcraft UI suite for Retail 12.1.7 and experimental WoW Forever 1.60.1 that you can install, understand, and tune from one settings experience.
 {: .fs-6 .fw-300 }
 
-**Current Release: 5.5.8-beta3**
+**Current Release: 5.5.8-beta4**
 {: .label .label-purple }
 
 {: .note }
-**Beta 5.5.8-beta3 supports Retail 12.1.7 and experimental WoW Forever 1.60.1.**
-This beta adds Click-to-Edit, global Settings Undo/Redo, Conditional Spec &
-Activity Overrides, Gear & Talent Loadouts, Integrated Group Finder, Automatic
-Debuff Priority for Group Frames, Nameplate Debuff Conditions, Per-Icon Talent
-Conditions in Cooldown Manager, and a Party Interrupt Tracker, paired with a
-suite-wide performance overhaul for faster logins, steadier raid/Mythic+ FPS,
-smoother combat-end transitions, and lower idle CPU.
+**Beta 5.5.8-beta4 supports Retail 12.1.7 and experimental WoW Forever 1.60.1.**
+This beta adds an independent Calendar skin and improves feedback on buttons,
+tabs, and text fields. To change Calendar styling, open **Appearance → Skinning
+→ Skin Blizzard Frames**, choose **Calendar (Req. Reload)**, and reload the UI.
 One archive supports interfaces **120107** and **16001**.
 See the [release notes](changelog) for cumulative changes and client-specific
 limits.
