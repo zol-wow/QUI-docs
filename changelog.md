@@ -8,7 +8,7 @@ nav_order: 5
 
 This page summarizes the current beta and previous releases. For every release entry and technical fix, see the full [CHANGELOG.md](https://github.com/zol-wow/QUI/blob/beta/CHANGELOG.md).
 
-## Current Release: 5.5.8-beta4
+## Current Release: 5.5.8-beta5
 
 > **Beta release.** One download supports Retail 12.1.7 and experimental WoW
 > Forever 1.60.1 (interfaces 120107 and 16001).
@@ -82,6 +82,8 @@ This page summarizes the current beta and previous releases. For every release e
 
 ### Fixed
 
+- Fixed a Cooldown Manager issue that could hide learned abilities such as
+  Throw Glaive from the Essential bar after `/reload`.
 - Selected tabs follow Blizzard's active tab, and pressing a tab still shows
   feedback after switching away and back.
 - List rows clear their hover highlight when hidden or reused. Group Finder

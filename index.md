@@ -10,13 +10,14 @@ nav_order: 1
 A modular World of Warcraft UI suite for Retail 12.1.7 and experimental WoW Forever 1.60.1 that you can install, understand, and tune from one settings experience.
 {: .fs-6 .fw-300 }
 
-**Current Release: 5.5.8-beta4**
+**Current Release: 5.5.8-beta5**
 {: .label .label-purple }
 
 {: .note }
-**Beta 5.5.8-beta4 supports Retail 12.1.7 and experimental WoW Forever 1.60.1.**
-This beta adds an independent Calendar skin and improves feedback on buttons,
-tabs, and text fields. To change Calendar styling, open **Appearance → Skinning
+**Beta 5.5.8-beta5 supports Retail 12.1.7 and experimental WoW Forever 1.60.1.**
+This beta fixes an issue that could hide learned abilities such as Throw
+Glaive from the Essential bar after `/reload`.
+To change the Calendar skin added in beta4, open **Appearance → Skinning
 → Skin Blizzard Frames**, choose **Calendar (Req. Reload)**, and reload the UI.
 One archive supports interfaces **120107** and **16001**.
 See the [release notes](changelog) for cumulative changes and client-specific
